@@ -1,0 +1,10 @@
+# Built programs and editor info: recreated by `make`, and tied to one computer
+build/
+compile_commands.json
+.cache/
+
+# Never publish Wi-Fi passwords or API keys
+secrets.h
+.env
+
+.DS_Store
